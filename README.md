@@ -1,1 +1,1 @@
-# recursion
+This is the recursion project for the Odin Project.
